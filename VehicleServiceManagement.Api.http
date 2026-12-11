@@ -1,0 +1,24 @@
+@VehicleServiceManagement_HostAddress = http://localhost:5060
+
+### Get all vehicle service orders
+GET {{VehicleServiceManagement_HostAddress}}/api/serviceorders
+Accept: application/json
+
+### Get vehicle service order by ID
+GET {{VehicleServiceManagement_HostAddress}}/api/serviceorders/1
+Accept: application/json
+
+### Create a new vehicle service order
+POST {{VehicleServiceManagement_HostAddress}}/api/serviceorders
+Content-Type: application/json
+
+{
+  "registrationNumber": "TN-07-XY-4321",
+  "ownerName": "Kavya Krishnan",
+  "contactPhone": "9876543210",
+  "vehicleModel": "Maruti Baleno Alpha",
+  "serviceType": "General Service & Oil Change",
+  "mechanicNotes": "Check battery voltage and replace engine oil.",
+  "estimatedCost": 4500.00,
+  "scheduledDate": "2026-12-20T10:00:00Z"
+}
